@@ -1,0 +1,7 @@
+﻿{
+  "name": "my/telegram-bot",
+  "description": "Telegram bot with scheduling system",
+  "require": {
+    "php": ">=8.0"
+  }
+}
